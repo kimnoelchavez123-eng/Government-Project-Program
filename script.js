@@ -6,14 +6,13 @@
 const scholarships = [
   {
     id: "dost",
+    link: "https://www.science-scholarships.ph/?__cf_chl_tk=Cr0kKNVyLipziJVxVdek9uK__h3N-Ghh0W3msd01JjYnXD-SN2MrDm53b_v8lJmh7Xl0Zt0nJaHrqu6tk-myWIIreCHHPnhD-gtWuruT9d7YxDX6ihBEG9wBbCcIjPzISJ7wMCHyz8-mcCRsLQM-qOSzXrfF",
     title: "DOST Scholarships",
     summary:
       "Offered through the Department of Science and Technology (DOST) for priority courses in science, technology, engineering, and mathematics (RA 7687, Merit, and JLSSS RA 10612).",
     overview:
       "Offered by the Department of Science and Technology – Science Education Institute (DOST-SEI) to support talented Filipino students pursuing science and technology-related courses.",
-  
-
-      application2undergraduate: [
+    application2undergraduate: [
       "Natural-born Filipino citizen of good moral character and good health.",
       "Graduating Grade 12 student (all STEM strand students qualify; non-STEM students must be in the top 5% of their graduating class) or an eligible senior high/high school graduate with no post-secondary (college or vocational) units earned.",
       "Willing to pursue a priority Science & Technology (S&T) degree program under RA 7687, Merit, or RA 10612.",
@@ -45,15 +44,14 @@ const scholarships = [
   },
   {
     id: "ched",
+    link: "https://bpms.ched.gov.ph/selection",
     title: "CHED Financial Assistance",
     summary:
       "The Commission on Higher Education provides Full and Half Merit scholarships, PESFA (Private Education Student Financial Assistance), Tulong Dunong, and UniFAST Tertiary Education Subsidy (TES) programs.",
     overview:
       "The Commission on Higher Education offers financial assistance to qualified Filipino college students through different programs, including Tulong Dunong, Tertiary Education Subsidy, and CHED Merit Scholarship.",
-    application:[
-      
-    ],
-      eligibility: [
+    application: [],
+    eligibility: [
       "Must be a Filipino citizen.",
       "Must be enrolled in an eligible undergraduate degree program.",
       "Must meet the financial or academic qualifications of the chosen program.",
@@ -78,6 +76,7 @@ const scholarships = [
   },
   {
     id: "cebu",
+    link: "https://www.facebook.com/CebuCityScholarshipProgram",
     title: "Cebu City College Scholarship Program",
     summary:
       "Provides financial aid, tuition grants, and allowances for poor but deserving residents of Cebu City enrolled in accredited local colleges and universities.",
@@ -110,6 +109,7 @@ const scholarships = [
   },
   {
     id: "tesda",
+    link: "https://www.tesda.gov.ph/About/TESDA/1279",
     title: "TESDA & Local Government Partnerships",
     summary:
       "Joint programs like the TESDA and University of Cebu partnership offer full diplomas in fields like Hospitality and Management with free tuition and living allowances.",
@@ -146,6 +146,7 @@ const scholarships = [
   },
   {
     id: "CP-GIFTS",
+    link: "https://www.cebu.gov.ph/coming-soon/",
     title: "Cebu Provincial Government – CP-GIFTS",
     summary:
       "The Cebu Provincial Government offers the CP-GIFTS scholarship program to support deserving students in pursuing higher education.",
@@ -180,6 +181,7 @@ const scholarships = [
   },
   {
     id: "MLUWERNEIR",
+    link: "https://cebuanafoundationscholarshipmanagementsystem.com/",
     title: "Cebuana Lhuillier Foundation Scholarship",
     summary:
       "The Cebuana Lhuillier Foundation offers scholarships to support deserving students in pursuing higher education.",
@@ -235,11 +237,7 @@ const listSection = (title, lines = []) =>
   lines.length
     ? [
         el("h3", { text: title }),
-        el(
-          "ul",
-          {},
-          lines.map((text) => el("li", { text })),
-        ),
+        el("ul", {}, lines.map((text) => el("li", { text }))),
       ]
     : [];
 
@@ -286,7 +284,7 @@ function render(title, showBack, nodes) {
 const showList = () =>
   render("Choose a scholarship", false, scholarships.map(createCard));
 
-//the details of one scholarship (same content as before) kani kay kaduha pero kato ng naas ubos
+//the details of one scholarship, with the website link sa ubos
 const showDetails = (item, showBack) =>
   render(item.title, showBack, [
     el("h3", { text: "Overview" }),
@@ -296,10 +294,15 @@ const showDetails = (item, showBack) =>
     ...listSection("Eligibility", item.eligibility),
     ...listSection("Documents", item.documents),
     ...listSection("Benefits", item.benefits),
-    el("button", {
+    el("a", {
       className: "modal-action",
-      text: "Apply (wala pa)",
-      attrs: { type: "button", disabled: "" },
+      text: "Apply Here",
+      attrs: {
+        href: item.link,
+        target: "_blank",
+        rel: "noopener noreferrer",
+        style: "display: inline-block",
+      },
     }),
   ]);
 
