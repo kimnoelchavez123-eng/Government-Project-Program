@@ -11,21 +11,26 @@ const scholarships = [
       "Offered through the Department of Science and Technology (DOST) for priority courses in science, technology, engineering, and mathematics (RA 7687, Merit, and JLSSS RA 10612).",
     overview:
       "Offered by the Department of Science and Technology – Science Education Institute (DOST-SEI) to support talented Filipino students pursuing science and technology-related courses.",
-    eligibility: [
-      "Must be a natural-born Filipino citizen.",
-      "Must be a graduating Grade 12 student or eligible graduate who has not yet earned college or vocational units.",
-      "STEM students may apply; non-STEM students must belong to the top 5% of their graduating class.",
-      "Must have good moral character and good health.",
-      "Must enroll in a DOST-approved priority science and technology course.",
-      "Must pass the DOST scholarship examination and selection process.",
+  
+
+      application2undergraduate: [
+      "Natural-born Filipino citizen of good moral character and good health.",
+      "Graduating Grade 12 student (all STEM strand students qualify; non-STEM students must be in the top 5% of their graduating class) or an eligible senior high/high school graduate with no post-secondary (college or vocational) units earned.",
+      "Willing to pursue a priority Science & Technology (S&T) degree program under RA 7687, Merit, or RA 10612.",
     ],
-    documents: [
-      "Birth certificate.",
-      "Grade 11 and Grade 12 report cards.",
-      "Certificate of good moral character.",
-      "Certificate of good health.",
-      "Required school certification forms.",
-      "Other supporting documents required by DOST.",
+    application: [
+      " Register online during the open application window using a personal email (avoid school-issued domains).",
+      " Fill out the form and upload requirements, which typically include DOST-SEI forms (such as Forms C–J for good moral character, good health, principal's certification, residency, and declarations), PSA/local civil registry birth certificate, recent passport photo, and proof of income (if applicable).",
+      " Pick your preferred testing center and submit before the deadline.",
+      " Take the qualifying exam if invited—for the 2027 cycle, exams were held on November 14–15, 2026.",
+    ],
+    eligibility: [
+      "Citizenship & Character: Natural-born Filipino citizen, of good moral character, and in good health.",
+      "Academic Background: Graduating Grade 12 student in SY 2025–2026, or a prior Grade 12 graduate who has not earned any post-secondary (college or vocational) units.",
+      "STEM Strand: All students belonging to the STEM class are eligible.",
+      "Non-STEM Strand: Must belong to the top 5% of the graduating class.",
+      "Residency: Resident of the municipality for at least 4 years as attested by the barangay.",
+      "Prior DOST Exam History: May have applied previously and did not qualify, or qualified previously without availing of the award.",
     ],
     benefits: [
       "₱8,000 monthly living allowance.",
@@ -45,7 +50,10 @@ const scholarships = [
       "The Commission on Higher Education provides Full and Half Merit scholarships, PESFA (Private Education Student Financial Assistance), Tulong Dunong, and UniFAST Tertiary Education Subsidy (TES) programs.",
     overview:
       "The Commission on Higher Education offers financial assistance to qualified Filipino college students through different programs, including Tulong Dunong, Tertiary Education Subsidy, and CHED Merit Scholarship.",
-    eligibility: [
+    application:[
+      
+    ]
+      eligibility: [
       "Must be a Filipino citizen.",
       "Must be enrolled in an eligible undergraduate degree program.",
       "Must meet the financial or academic qualifications of the chosen program.",
@@ -107,6 +115,12 @@ const scholarships = [
       "Joint programs like the TESDA and University of Cebu partnership offer full diplomas in fields like Hospitality and Management with free tuition and living allowances.",
     overview:
       "The Technical Education and Skills Development Authority (TESDA), together with local government units and partner training institutions, provides scholarships for Filipinos who want to develop technical and vocational skills.",
+    application: [
+      "1. Check available programs and slots: Look up active programs like TWSP, STEP, PESFA, or Tulong Trabaho and see which courses have open slots.",
+      "2. Submit your application: Apply through the official online portal, a regional/provincial TESDA office, or an accredited training center's registration link.",
+      "3. Prepare your requirements: Have copies of your PSA birth certificate, valid ID, proof of education (diploma, TOR, Form 137/138, or ALS certificate), ID photos, and any program-specific documents (such as a barangay certificate or marriage certificate) ready.",
+      "4. Wait for screening and confirmation: Training centers or TESDA offices review applications and notify selected applicants by email, SMS, or call with next steps.",
+    ],
     eligibility: [
       "Must be a Filipino citizen.",
       "Must meet the minimum age requirement of the chosen training program.",
@@ -123,36 +137,35 @@ const scholarships = [
       "Other documents required by TESDA.",
     ],
     benefits: [
-      "Free technical-vocational training.",
-      "Free competency assessment for eligible qualifications.",
-      "Training Support Fund of ₱160 per eight-hour training day under applicable programs.",
-      "Free training materials and other training-related support, subject to program guidelines.",
-      "Opportunity to earn a National Certificate (NC) or Certificate of Competency (COC), depending on the qualification.",
-      "Access to skills development and employment opportunities.",
+      "Common Scholarship Benefits",
+      "Free technical-vocational training",
+      "Free National Certificate (NC) assessment",
+      "Training allowance/support fund (varies by program)",
+      "Starter toolkits or training materials for eligible programs (such as STEP)",
     ],
   },
   {
     id: "CP-GIFTS",
-      title: "Cebu Provincial Government – CP-GIFTS",
+    title: "Cebu Provincial Government – CP-GIFTS",
     summary:
       "The Cebu Provincial Government offers the CP-GIFTS scholarship program to support deserving students in pursuing higher education.",
     overview:
       "The Cebu Provincial Government's Grant-in-Aid for Tertiary Students (CP-GIFTS) provides financial assistance to deserving students from Cebu Province who are pursuing higher education.",
     eligibility: [
-      "Must be a qualified resident of Cebu Province.",
-      "Must be enrolled in a four-year degree program.",
-      "Must attend an eligible public higher education institution, such as a State University or College (SUC), Local University or College (LUC), or other public HEI.",
-      "Must maintain at least an 85% grade average.",
-      "Must qualify for an available scholarship slot.",
-      "Must comply with the program's screening requirements.",
+      "Incoming first-year college student enrolled in a public college or university, with no failing grades.",
+      "At least an 85% General Weighted Average (GWA), or equivalent, based on Senior High School first- and second-semester grades.",
+      "Resident of Cebu Province for at least one year; the applicant or a parent/legal guardian must be a registered voter of Cebu Province.",
+      "Combined annual household income must not exceed ₱200,000.",
+      "Must not receive another scholarship or educational assistance program that provides a living allowance.",
     ],
     documents: [
-      "PSA birth certificate.",
-      "Certificate of residency.",
-      "Certificate of registration or enrollment.",
-      "Latest report card or transcript of records.",
-      "Valid identification.",
-      "Other documents requested by the Provincial Scholarship Office or endorsing official.",
+      "Certified true copy of Senior High School report card (1st and 2nd semesters) showing at least an 85% GWA",
+      "Certificate of Good Moral Character (signed by the principal and endorsed by the district supervisor)",
+      "Barangay certification proving residency",
+      "Voter's ID or COMELEC voter's certification (applicant or parent/guardian)",
+      "BIR Income Tax Return (ITR) or tax exemption certificate for parents or guardians",
+      "Study load or proof of enrollment / school admission confirmation",
+      "Accomplished Student Information Form, Letter of Attestation, and signed Terms and Conditions form",
     ],
     benefits: [
       "₱10,000 financial assistance per semester.",
@@ -160,23 +173,32 @@ const scholarships = [
       "Available through scholarship slots allocated by the Governor, Vice Governor, and Provincial Board members.",
       "Opportunity for financially deserving students to continue their college education.",
     ],
+    application: [
+      "Applications are processed on a first-come, first-served basis. For the 2026 season launched by the Capitol, 5,900 total slots were opened—2,500 under the Office of the Governor, 1,500 under the Office of the Vice Governor, and 1,900 across the 19 Provincial Board members (100 slots per board member).",
+      "Walk-in submission: Submit completed forms and documents to the Receiving Office at the Capitol Executive Building or coordinate with your district Provincial Board member's office.",
+    ],
   },
   {
     id: "MLUWERNEIR",
     title: "Cebuana Lhuillier Foundation Scholarship",
-    summary: 
+    summary:
       "The Cebuana Lhuillier Foundation offers scholarships to support deserving students in pursuing higher education.",
-    overview: 
+    overview:
       "The Cebuana Lhuillier Foundation provides financial assistance to economically disadvantaged Filipino college students enrolled in qualified public colleges and universities.",
     eligibility: [
       "Must be a Filipino citizen.",
-      "Must be an incoming or currently enrolled college student at a public university or college.",
-      "Must be taking an eligible course, including Information Technology.",
-      "Must have a general weighted average of at least 85%.",
-      "Must have no failing grades.",
-      "Total annual family income must not exceed ₱350,000.",
-      "Applicant or a qualified relative must be a Cebuana Lhuillier client.",
-      "Must have a Cebuana Lhuillier Microsavings account.",
+      "The applicant or any of his or her relatives by consanguinity up to a second degree or relative by affinity up to a first degree must be a Cebuana Lhuillier client.",
+      "Must have a Cebuana Lhuillier Microsavings account (where grants will be credited).",
+      "An incoming or currently enrolled college student at a public university or college in any of the following programs only:",
+      "Accountancy or Finance Management courses",
+      "Business courses",
+      "Hotel & Restaurant Management and Hospitality Management courses",
+      "Engineering courses (Electrical, Civil, Mechanical, and Industrial)",
+      "Architecture",
+      "Psychology",
+      "Information Technology (IT)",
+      "Should have a total annual family income not exceeding PHP 350,000 (Submit Income Tax Return (ITR), Company Payslip or Certificate of BIR Tax Exemption or Certification of Non-Filing of Income).",
+      "Must have a general weighted average (GWA) of 85% or its equivalent from the last semester or school attended.",
     ],
     documents: [
       "Latest report card or transcript of records.",
@@ -194,9 +216,9 @@ const scholarships = [
       "Monthly learning sessions and training.",
       "Leadership development programs.",
       "Education-to-Employment opportunities after graduation.",
-      "Membership in the Cebuana Lhuillier Scholar Alumni Association."
+      "Membership in the Cebuana Lhuillier Scholar Alumni Association.",
     ],
-  }
+  },
 ];
 
 /* ---------- Helpers ---------- */
@@ -213,22 +235,35 @@ const listSection = (title, lines = []) =>
   lines.length
     ? [
         el("h3", { text: title }),
-        el("ul", {}, lines.map((text) => el("li", { text }))),
+        el(
+          "ul",
+          {},
+          lines.map((text) => el("li", { text })),
+        ),
       ]
     : [];
 
 //Scholarship cards
 const createCard = (s) =>
-  el("button", { className: "option", attrs: { type: "button", "data-id": s.id } }, [
-    el("div", {}, [el("strong", { text: s.title }), el("span", { text: s.summary })]),
-  ]);
+  el(
+    "button",
+    { className: "option", attrs: { type: "button", "data-id": s.id } },
+    [
+      el("div", {}, [
+        el("strong", { text: s.title }),
+        el("span", { text: s.summary }),
+      ]),
+    ],
+  );
 
 const cardsEl = document.querySelector(".cards");
 cardsEl.replaceChildren(...scholarships.map(createCard));
 
 const findCard = (e) => {
   const card = e.target.closest(".option");
-  return card && { card, item: scholarships.find((s) => s.id === card.dataset.id) };
+  return (
+    card && { card, item: scholarships.find((s) => s.id === card.dataset.id) }
+  );
 };
 
 //Popup
@@ -248,13 +283,16 @@ function render(title, showBack, nodes) {
 }
 
 //list of scholarships ang una una sa scholar kato ning naa sud sa browse gud
-const showList = () => render("Choose a scholarship", false, scholarships.map(createCard));
+const showList = () =>
+  render("Choose a scholarship", false, scholarships.map(createCard));
 
 //the details of one scholarship (same content as before) kani kay kaduha pero kato ng naas ubos
 const showDetails = (item, showBack) =>
   render(item.title, showBack, [
     el("h3", { text: "Overview" }),
     el("p", { text: item.overview }),
+    ...listSection("Applications for undergraduates", item.application2undergraduate),
+    ...listSection("Application", item.application),
     ...listSection("Eligibility", item.eligibility),
     ...listSection("Documents", item.documents),
     ...listSection("Benefits", item.benefits),
@@ -300,7 +338,7 @@ function closeModal() {
   panel.addEventListener(
     "transitionend",
     (e) => e.target === panel && e.propertyName === "opacity" && finish(),
-    { once: true }
+    { once: true },
   );
   setTimeout(finish, 500); // safety net
 }
@@ -310,7 +348,7 @@ document.querySelectorAll("[data-open]").forEach((link) =>
   link.addEventListener("click", (e) => {
     e.preventDefault();
     openModal(link);
-  })
+  }),
 );
 
 //Card on the page: open its details directly
