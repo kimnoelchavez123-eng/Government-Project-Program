@@ -52,7 +52,7 @@ const scholarships = [
       "The Commission on Higher Education offers financial assistance to qualified Filipino college students through different programs, including Tulong Dunong, Tertiary Education Subsidy, and CHED Merit Scholarship.",
     application:[
       
-    ]
+    ],
       eligibility: [
       "Must be a Filipino citizen.",
       "Must be enrolled in an eligible undergraduate degree program.",
