@@ -169,13 +169,6 @@ main section {
   border: 1px solid var(--sky-2);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-}
-
-#about .people figure:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-hover);
-  border-color: var(--blue);
 }
 
 #about .people img {
@@ -489,4 +482,11 @@ html.modal-open {
   .btn:hover {
     transform: none;
   }
+}
+
+/* no hover effect on the faces (keep this at the very bottom) */
+#about .people figure:hover {
+  transform: none;
+  box-shadow: var(--shadow);
+  border-color: var(--sky-2);
 }
