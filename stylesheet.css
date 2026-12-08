@@ -137,6 +137,43 @@ main section {
   box-shadow: none;
 }
 
+#about .people {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  margin: 1.2rem 0;
+}
+
+#about .people figure {
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+  justify-items: center;
+}
+
+#about .people img {
+  width: 100%;
+  max-width: 160px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--sky-2);
+  box-shadow: var(--shadow);
+}
+
+#about .people h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--navy);
+}
+
+@media (max-width: 600px) {
+  #about .people {
+    grid-template-columns: repeat(2, 1fr); /* 2 x 2 on phones */
+  }
+}
+
 .btn {
   display: inline-block;
   margin-top: 0.4rem;
